@@ -1,4 +1,17 @@
-# CAPM-based portfolio optimisation of Indian equity mutual funds
+<div align="center">
+
+# CAPM Portfolio Optimisation of Indian Mutual Funds
+
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![pandas](https://img.shields.io/badge/pandas-2.3-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-1.26-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+[![SciPy](https://img.shields.io/badge/SciPy-1.15-8CAAE6?logo=scipy&logoColor=white)](https://scipy.org/)
+[![tests](https://img.shields.io/badge/tests-11%20passing-2EA44F?logo=pytest&logoColor=white)](tests/)
+[![data](https://img.shields.io/badge/data-AMFI%20|%20Yahoo%20|%20FRED-B8860B)]()
+[![status](https://img.shields.io/badge/status-complete-147D64)]()
+[![license](https://img.shields.io/badge/license-MIT-64748B)](LICENSE)
+
+</div>
 
 Quarterly portfolio construction across eight Indian large-, mid- and small-cap mutual
 funds, comparing CAPM-based mean-variance optimisation with historical-mean
